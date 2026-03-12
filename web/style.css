@@ -1,0 +1,176 @@
+*, *::before, *::after {
+    margin: 0;
+    padding: 0;
+    outline: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+    border: none;
+}
+
+div#offcanvasNavbar {
+    flex-grow: 0;
+}
+
+body {
+  background-color:white;
+  font-family: "Comfortaa", cursive;
+}
+main {
+  margin: 20px 20px 0 20px;
+}
+
+
+
+#highlight {
+  background-color: hsl(252, 30%,95%);
+  border-radius: 10px;
+  margin: 68px 0;
+  padding: 10px;
+}
+#about {
+  background-color: #176b87;
+  border-radius: 10px;
+  margin-top: 20px;
+  padding: 10px;
+}
+#highlight h1,
+#about h1 {
+  font-size: 5rem;
+  text-shadow: 2px 2px 8px black;
+}
+
+#trending-today {
+  background-color: hsl(252, 30%,95%);
+  border-radius: 10px;
+  padding: 10px;
+  margin: 0;
+}
+#topics {
+  background-color: #eeeeee;
+  border-radius: 10px;
+  padding: 20px;
+  margin-top: 20px;
+}
+#community {
+  background-color: #eeeeee;
+  border-radius: 10px;
+}
+#trending-today > h2,
+#topics > h2,
+#community > h2 {
+  color: black;
+  text-shadow: none;
+  text-shadow: 2px 2px 8px black;
+}
+h2 {
+  text-align: center;
+  font-size: 3rem;
+  padding: 20px;
+  text-shadow: 2px 2px 8px black;
+}
+.card {
+  margin: auto;
+  padding: 10px;
+  transition: all 0.5s;
+  background-color: black;
+  box-shadow: rgba(0, 0, 0, 0.2) 0px 12px 28px 0px,
+    rgba(0, 0, 0, 0.1) 0px 2px 4px 0px,
+    rgba(255, 255, 255, 0.05) 0px 0px 0px 1px inset;
+}
+.card:hover {
+  transform: scale(1.03);
+}
+.btn-primary:hover {
+  background-color: black;
+}
+
+#section-2{
+  background-color:hsl(252, 30%,95%);
+  border-radius: 10px;
+  text-align: center;
+  margin-top: 40px;
+}
+
+#section-3 {
+  background-color:hsl(252, 30%,95%);
+  border-radius: 10px;
+  text-align: center;
+  margin-top: 40px;
+  padding-bottom: 20px;
+}
+#section-3-messege {
+  margin-top: auto;
+  padding: 10px;
+  padding-bottom: 10px;
+  
+}
+
+#social-media {
+  display: inline-block;
+}
+#social-media img {
+  padding-left: 10px;
+  padding-right: 10px;
+}
+footer {
+  padding: 20px;
+}
+
+.box-area {
+  background-color: #eeeeee;
+  padding: 20px;
+  margin: 20px;
+}
+::placeholder {
+  font-size: 16px;
+}
+.rounded-4 {
+  border-radius: 20px;
+}
+.rounded-5 {
+  border-radius: 30px;
+}
+
+a.logo{
+   font-size: 1.8rem;
+   padding: 0;
+   margin: 0;
+   text-decoration: none;
+}
+
+body.login-body, body.signup-body{
+    background-color: hsl(252, 30%,95%);
+}
+
+.profile-photo {
+    width: 3rem;
+    height: 3rem;
+/*    align-self: start;*/
+    border-radius: 50%;
+}
+
+.search-bar {
+    background: white;
+    border-radius: 2rem;
+    padding: 0.2rem 1rem;
+    margin-right:87px;
+}
+
+.search-bar input[type="search"] {
+    background: transparent;
+    width: 30vw;
+    margin-left: 1rem;
+    font-size: 0.9rem;
+    color: hsl(252, 30%, 17%);
+    border:none;
+}
+
+.search-bar input[type="search"]:focus-visible{
+    border:none;
+}
+
+
+nav .search-bar input[type="search"]::placeholder {
+    color: hsl(252, 15%, 65%);
+}

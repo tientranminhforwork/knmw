@@ -1,0 +1,6 @@
+<component name="ArtifactManager">
+  <artifact type="war" name="knmw-war">
+    <output-path>$PROJECT_DIR$/out/artifacts/knmw_war</output-path>
+    <root id="archive" name="knmw-war.war" />
+  </artifact>
+</component>
